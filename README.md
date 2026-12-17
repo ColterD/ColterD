@@ -6,6 +6,11 @@ What happens when an AI agent says it ran a tool but never made the call? In my 
 
 [Portfolio](https://colter.dev/) · [LinkedIn](https://www.linkedin.com/in/colter-dahlberg/)
 
+## Independent AI labs
+
+- **[LLM Inference Benchmark Lab](https://github.com/ColterD/llm-inference-benchmark-lab)** — On my RTX 4090, speculative decoding raised the median completion rate from 93.5 to 135.4 tokens/s on six prompts run twice. Replay the measurements and see why two capped responses warrant a closer look.
+- **[Agent Reliability Lab](https://github.com/ColterD/agent-reliability-lab)** — A Python exercise with synthetic traces. One variant stopped promising tool calls it never made, but both verified just one of eight tasks. The audit separates a successful tool response from a confirmed outcome.
+
 ## Open-source contributions
 
 - **OpenViking** — I [investigated retrieval timeouts](https://github.com/volcengine/OpenViking/issues/3493) and added a way to [pass provider-specific options to the OpenAI embedder](https://github.com/volcengine/OpenViking/pull/3495). I also [fixed how dashboards identify MCP traffic](https://github.com/volcengine/OpenViking/pull/3494).
