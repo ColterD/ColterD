@@ -8,8 +8,12 @@ What happens when an AI agent says it ran a tool but never made the call? In my 
 
 ## Open-source contributions
 
-- **OpenViking** — I [investigated retrieval timeouts](https://github.com/volcengine/OpenViking/issues/3493) and added a way to [pass provider-specific options to the OpenAI embedder](https://github.com/volcengine/OpenViking/pull/3495).
+- **OpenViking** — I [investigated retrieval timeouts](https://github.com/volcengine/OpenViking/issues/3493) and added a way to [pass provider-specific options to the OpenAI embedder](https://github.com/volcengine/OpenViking/pull/3495). I also [fixed how dashboards identify MCP traffic](https://github.com/volcengine/OpenViking/pull/3494).
 - **NornicDB** — I [fixed the configuration path](https://github.com/orneryd/NornicDB/pull/1) so the embedding client receives the API key supplied to the server.
+- **Frayd** — I added a [reproducible Docker setup](https://github.com/kattiest/Frayd/pull/1) and helped [preserve media state](https://github.com/kattiest/Frayd/pull/5).
+- **gtk-rs** — I contributed fixes to [Rust bindings for GLib](https://github.com/gtk-rs/gtk-rs-core/pull/2130) and [dependency checks for GTK 4](https://github.com/gtk-rs/gtk4-rs/pull/2420).
+
+[More merged changes and issue reports](https://github.com/ColterD/ColterD/blob/main/CONTRIBUTIONS.md) · OpenViking MCP observability, Hermes Agent, Paperclip and Google Drive MCP
 
 ## My projects
 
